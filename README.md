@@ -9,6 +9,10 @@ Chaque site du club dispose de son propre dossier avec son code, ses tests et sa
 
 ## Lancer le portail en local
 
+Pour travailler avec D1 en local, utiliser Node.js 24, `npm ci` puis `npm run dev`. Consulter le [guide des trois environnements](docs/deploiement.md) avant toute publication.
+
+### Aperçu statique sans D1
+
 Depuis la racine du dépôt, exécuter les commandes suivantes avec Python 3.
 
 ```sh

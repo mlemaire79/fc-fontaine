@@ -4,4 +4,4 @@ Le tournoi de palets conserve son état et son historique dans le stockage local
 
 Voir le [guide des palets](../tournoi-palets/README.md).
 
-Aucune base distante n’est configurée. Le dossier `database/migrations/` accueillera les évolutions du schéma et `database/seeds/` les jeux de données d’initialisation.
+La future API utilisera la liaison `DB` de son [environnement](deploiement.md). Les données des palets restent dans le navigateur et aucune synchronisation D1 n’est active. Le dossier `database/migrations/` accueillera les évolutions du schéma et `database/seeds/` les jeux de données d’initialisation.
