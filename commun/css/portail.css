@@ -9,10 +9,8 @@ a.card { color:white; text-decoration:none; background:linear-gradient(130deg,#0
 a.card:hover, a.card:focus-visible { border-color:var(--green); box-shadow:0 0 0 1px var(--green) }
 svg { width:150px; margin-bottom:28px; color:#92aba1; stroke:currentColor; stroke-width:2.5; fill:#10291e }
 a svg { color:var(--green) }
-section h2:after { background:#688277 }
 .card p { margin-bottom:32px }
 strong { margin-top:auto; padding:14px 0; border-radius:8px }
-section strong { color:#b6c8c0; text-transform:uppercase; letter-spacing:.08em }
 @media(max-width:600px){
   header { padding:16px 0 }
   header img { width:48px; height:56px }
