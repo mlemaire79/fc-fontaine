@@ -4,13 +4,13 @@ Application statique pour les inscriptions, les qualifications, les phases final
 
 ## Démarrer le site
 
-Depuis le dossier `tournoi-palets/`, avec Python 3 installé, lancer le serveur local.
+Lancer le serveur Python 3 à la racine du dépôt pour inclure les ressources de `commun/`.
 
 ```sh
 python3 -m http.server 8080 --bind 127.0.0.1
 ```
 
-Ouvrir [le tournoi](http://127.0.0.1:8080/) ou [le règlement](http://127.0.0.1:8080/reglement.html). Aucune compilation ni installation de paquets JavaScript n’est nécessaire.
+Ouvrir [le tournoi](http://127.0.0.1:8080/tournoi-palets/) ou [le règlement](http://127.0.0.1:8080/tournoi-palets/reglement.html). Aucune compilation ni installation de paquets JavaScript n’est nécessaire.
 
 Les données sont enregistrées dans le navigateur. Utiliser le même profil et la même adresse, port compris, pour retrouver un tournoi. Télécharger le PDF depuis **Phases finales** avant de démarrer une nouvelle édition. Le PDF sert à consulter les résultats et ne permet pas de restaurer un tournoi.
 
@@ -31,7 +31,7 @@ Les données sont enregistrées dans le navigateur. Utiliser le même profil et 
 
 ## Tests
 
-Avec Node.js installé, exécuter depuis la racine du dépôt.
+Avec Node.js installé, exécuter depuis `tournoi-palets/`.
 
 ```sh
 node tests/tournoi.test.cjs

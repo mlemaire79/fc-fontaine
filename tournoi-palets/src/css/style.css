@@ -1,29 +1,6 @@
-*{box-sizing:border-box}
-:root{color-scheme:dark;--green:#47ea60;--ink:#080a0b;--panel:#0b100fee;--line:#ffffff39}
-body{margin:0;color:white;background:var(--ink);font:16px Arial,sans-serif}
-body:before{content:"";position:fixed;inset:0;z-index:-1;background:
-linear-gradient(112deg,#08090b 52%,transparent 52.1% 75%,#06090a 75.1% 77%,transparent 77.1%),
-repeating-linear-gradient(90deg,transparent 0 24px,#001b1444 24px 26px),
-linear-gradient(#005334,#002b1a)}
-.wrap{width:min(1160px,93%);margin:auto}
-.hero{position:relative;padding:32px 0 28px}
-.tag,nav button,h1,h2,.teamTitle,.primary,.terrain,th,.stage h3{font-family:"Arial Black",Arial,sans-serif;font-weight:900;text-transform:uppercase}
-.tag{font:700 clamp(13px,1.5vw,19px) Arial;letter-spacing:.03em}
-h1{font-size:clamp(38px,7vw,87px);letter-spacing:-.055em;line-height:1;margin:13px 0 4px;-webkit-text-stroke:.02em}
-em,i{color:var(--green);font-style:normal}
-.sub{font-size:clamp(18px,2.4vw,27px);font-weight:bold;letter-spacing:-.03em}
-.sub:after,h2:after{content:'';display:block;width:94px;height:5px;border-radius:4px;background:var(--green);margin:13px 0}
+nav button,.teamTitle,.terrain,th,.stage h3{font-family:"Arial Black",Arial,sans-serif;font-weight:900;text-transform:uppercase}
 .rules{font-size:clamp(14px,1.6vw,19px);font-weight:bold}
-i{margin:0 6px}
-.crest{position:absolute;width:18%;max-height:93%;object-fit:contain;right:4%;top:3%;filter:drop-shadow(0 5px 8px #0006)}
 nav{display:grid;grid-template-columns:repeat(4,1fr);background:#fafafa;border-radius:12px;padding:8px;box-shadow:0 6px 20px #0003}
-button,input{font:inherit;border:1px solid #ffffff50;border-radius:8px;background:#131a18;padding:11px;color:inherit;min-width:0}
-button{cursor:pointer;font-weight:bold}
-button:hover{background:#234c38}
-button:disabled{opacity:.5;cursor:default}
-:focus-visible{outline:2px solid var(--green);outline-offset:2px}
-.primary,.selected{background:linear-gradient(160deg,#66fb72,#20cf49);color:#061509;border-color:transparent;padding:14px 20px;font-style:italic}
-.primary:hover,.selected:hover{background:#86ff97}
 nav button{display:flex;align-items:center;justify-content:center;gap:10px;background:transparent;color:var(--ink);border:none;font-size:clamp(13px,1.3vw,16px);letter-spacing:-.02em;padding:9px 3px}
 nav svg{width:31px;height:31px;padding:5px;fill:none;stroke:white;stroke-width:2;background:#005328;border-radius:50%}
 nav button:not(.active):hover{background:#dff7e7;color:var(--ink)}
@@ -34,11 +11,6 @@ span{background:#d8ffe3;color:#004529;padding:3px 8px;border-radius:14px;font-si
 #view{margin:30px 0 50px}
 .line,.match,.actions,.setup,footer{display:flex;align-items:center;gap:12px}
 .line,footer{justify-content:space-between}
-h2{font-size:clamp(22px,2.5vw,31px);letter-spacing:-.04em;margin:0}
-h2:after{width:67px;height:4px;margin:8px 0}
-p,small,.muted{color:#ccd7d2;font-size:15px}
-p{margin:7px 0;line-height:1.45}
-.card{background:var(--panel);border:1px solid var(--line);margin:17px 0;border-radius:14px;overflow:auto}
 .setup{padding:12px 18px;flex-wrap:wrap}
 .setup input{width:85px;font-weight:bold}
 .setup label{font-weight:bold}
