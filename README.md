@@ -5,6 +5,7 @@ Chaque site du club dispose de son propre dossier avec son code, ses tests et sa
 ## Sites
 
 - [Tournoi de palets](tournoi-palets/) — inscriptions, organisation des matchs, résultats et affichage public.
+- [Tournois de foot](tournoi-foot/) — espace en préparation.
 
 ## Lancer le portail en local
 
@@ -18,6 +19,12 @@ Ouvrir [le site](http://127.0.0.1:8080/) dans le navigateur. Consulter le [guide
 
 ## Ajouter un site
 
-Créer un dossier à côté de `tournoi-palets/`. Charger `../commun/club.css` avant les styles propres au site et utiliser le blason `../commun/logo-fcfc-blanc.png`. Ajouter un lien de retour vers `../index.html` et une entrée dans le portail à la racine.
+Créer un dossier à côté de `tournoi-palets/`. Charger `../commun/css/club.css` avant les styles propres au site et utiliser le blason `../commun/img/logo-fcfc-blanc.png`. Ajouter un lien de retour vers `../index.html` et une entrée dans le portail à la racine.
 
 Servir le dépôt entier pour que les sites accèdent aux ressources communes.
+
+## Repères techniques
+
+- [Architecture et responsabilités des dossiers](docs/architecture.md)
+- [Préparation du site et déploiement](docs/deploiement.md)
+- [Stockage et sauvegardes](docs/base-de-donnees.md)

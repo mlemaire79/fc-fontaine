@@ -1,0 +1,6 @@
+{
+  "name": "fc-fontaine",
+  "compatibility_date": "2026-01-01",
+  "build": { "command": "sh build.sh" },
+  "assets": { "directory": "./dist" }
+}
