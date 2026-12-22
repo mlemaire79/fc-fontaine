@@ -1,0 +1,11 @@
+{
+  "name": "fc-fontaine",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler dev --local",
+    "deploy:preproduction": "node deploy.mjs preproduction",
+    "deploy:production": "node deploy.mjs production",
+    "test": "node --test tests/*.test.mjs tournoi-palets/tests/*.test.cjs"
+  },
+  "devDependencies": { "wrangler": "4.176.2" }
+}

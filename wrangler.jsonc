@@ -1,6 +1,48 @@
 {
-  "name": "fc-fontaine",
+  "name": "fc-fontaine-local",
   "compatibility_date": "2026-01-01",
   "build": { "command": "sh build.sh" },
-  "assets": { "directory": "./dist" }
+  "assets": { "directory": "./dist" },
+  "vars": { "ENVIRONMENT": "local" },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "fc-fontaine-db-local",
+      "database_id": "local-only",
+      "remote": false,
+      "migrations_dir": "database/migrations"
+    }
+  ],
+  "env": {
+    "preproduction": {
+      "assets": { "directory": "./dist-preproduction" },
+      "build": { "command": "sh build.sh preproduction" },
+      "name": "fc-fontaine-dev",
+      "vars": { "ENVIRONMENT": "preproduction" },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "fc-fontaine-db-dev",
+          "database_id": "resolve-dev-before-deploy",
+          "remote": false,
+          "migrations_dir": "database/migrations"
+        }
+      ]
+    },
+    "production": {
+      "assets": { "directory": "./dist-production" },
+      "build": { "command": "sh build.sh production" },
+      "name": "fc-fontaine",
+      "vars": { "ENVIRONMENT": "production" },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "fc-fontaine-db-prod",
+          "database_id": "resolve-prod-before-deploy",
+          "remote": false,
+          "migrations_dir": "database/migrations"
+        }
+      ]
+    }
+  }
 }
